@@ -1,5 +1,21 @@
 # AI Coding 工具版本追蹤表
 
+## 2026-11-28 官方資料增量複查
+
+> 查證日期採 Asia/Taipei。版本狀態依 GitHub 官方 Releases API（stable = 非 draft、非 prerelease）；公告不代表本專案已安裝、重現或通過產品行為測試。
+
+| 項目 | 本次查核 | 查證日期 | 官方來源 | 待驗證／解讀邊界 |
+|---|---|---|---|---|
+| Claude Code | v2.1.332 stable | 2026-11-28 Asia/Taipei | [v2.1.332 release](https://github.com/anthropics/claude-code/releases/tag/v2.1.332) · [changelog](https://code.claude.com/docs/en/changelog) | 官方 Releases API 最新非 prerelease；release note 包含 MCP skills beta。未安裝或回歸測試，beta 能力不納入 stable 教學主線。 |
+| Gemini CLI | v0.71.1 stable | 2026-11-28 Asia/Taipei | [v0.71.1 release](https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.1) · [release channels](https://github.com/google-gemini/gemini-cli/blob/main/docs/changelogs/index.md) | 官方 Releases API 最新非 prerelease；標示為 patch release。未安裝或實測。 |
+| Codex CLI | rust-v0.172.0 stable | 2026-11-28 Asia/Taipei | [rust-v0.172.0 release](https://github.com/openai/codex/releases/tag/rust-v0.172.0) · [Releases](https://github.com/openai/codex/releases) | 官方 Releases API 最新非 prerelease；release notes 涉及 TUI、MCP 等功能。未安裝或實測。 |
+| MCP Python／TypeScript SDK | 本次未重查最新 SDK tag | 2026-11-28 Asia/Taipei | [Python SDK releases](https://github.com/modelcontextprotocol/python-sdk/releases) · [TypeScript SDK releases](https://github.com/modelcontextprotocol/typescript-sdk/releases) | 本次執行時間有限，沒有以官方 API 驗證 SDK 最新 tag；沿用舊版本結論不安全，標記待查。SDK 版本不代表 client/server 相容性測試。 |
+| MCP protocol | 2026-07-28 仍為最新正式 revision | 2026-11-28 Asia/Taipei | [Specification releases](https://github.com/modelcontextprotocol/modelcontextprotocol/releases) · [specification](https://modelcontextprotocol.io/specification/) | 官方 Releases 頁最新正式標籤仍為 2026-07-28；文件變更不直接等同 protocol release。 |
+| GitHub Changelog | 本月頁面最新可見更新至 11/25：Copilot code review billing 預設計入 organization；11/24 通知改善；11/23 issue statuses/repository boards public preview、Slack secret scanning false-positive 改善、coverage upload 格式錯誤提示 | 2026-11-28 Asia/Taipei | [2026 年 11 月 Changelog](https://github.blog/changelog/month/11-2026/) | 頁面目前最新項目為 11/25；屬 GitHub 平台公告，不推論三個 CLI 能力，亦非本專案實測。 |
+
+本次完成三個正式比較對象版本與 MCP protocol／GitHub Changelog 查核；MCP SDK 最新 tag 未取得，明確留待下次確認。未執行產品安全矩陣或 benchmark，仍為「待實測」，不填寫 PASS。
+
+
 > 這份表只記錄需要綁定版本的短期資訊；長期概念請放在主題文章。每次更新工具特定內容時，附官方來源與查證日期。
 
 ## 2026-11-21 官方資料增量複查
