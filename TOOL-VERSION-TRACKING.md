@@ -1,5 +1,20 @@
 # AI Coding 工具版本追蹤表
 
+## 2026-12-02 官方資料增量複查
+
+> 查證日期採 Asia/Taipei。版本狀態依官方 GitHub Releases API（stable = 非 draft、非 prerelease）；公告不代表本專案已安裝、重現或通過產品行為測試。
+
+| 項目 | 本次查核 | 查證日期 | 官方來源 | 待驗證／解讀邊界 |
+|---|---|---|---|---|
+| Claude Code | v2.1.334 stable | 2026-12-02 Asia/Taipei | [v2.1.334 release](https://github.com/anthropics/claude-code/releases/tag/v2.1.334) · [Releases](https://github.com/anthropics/claude-code/releases) | 2026-12-01 22:12 UTC 發布。包含 Windows ARM `/desktop`、模型列表搜尋、gateway config check 與 worktree 修正等；未安裝／回歸測試，功能公告不代表安全測試通過。 |
+| Gemini CLI | v0.71.1 stable | 2026-12-02 Asia/Taipei | [v0.71.1 release](https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.1) · [Releases](https://github.com/google-gemini/gemini-cli/releases) | 官方 API 最新非 draft、非 prerelease；未安裝或實測。 |
+| Codex CLI | rust-v0.172.0 stable | 2026-12-02 Asia/Taipei | [rust-v0.172.0 release](https://github.com/openai/codex/releases/tag/rust-v0.172.0) · [Releases](https://github.com/openai/codex/releases) | 官方 API 最新非 draft、非 prerelease；未安裝或實測。 |
+| MCP Python／TypeScript SDK | v2.3.0／v2.4.0 各自仍為最新 stable | 2026-12-02 Asia/Taipei | [Python SDK releases](https://github.com/modelcontextprotocol/python-sdk/releases) · [TypeScript SDK releases](https://github.com/modelcontextprotocol/typescript-sdk/releases) | 依官方 Releases API 各自最新非 draft、非 prerelease；不代表 client/server 相容性已測。 |
+| MCP protocol | 2026-07-28 仍為最新正式 revision | 2026-12-02 Asia/Taipei | [MCP releases](https://github.com/modelcontextprotocol/modelcontextprotocol/releases) · [Specification](https://modelcontextprotocol.io/specification/) | 官方 API 最新正式標籤仍為 2026-07-28；文件變更／提案不等同正式 protocol release。 |
+| GitHub Changelog | 12/1 可見三項：Targeted organization model rules 退役公告、平台限制預告、command palette 更新 | 2026-12-02 Asia/Taipei | [2026 年 Changelog](https://github.blog/changelog/month/12-2026/) · [平台限制公告](https://github.blog/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/) · [模型規則公告](https://github.blog/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/) | 平台限制自 2027-01-05 起推出；組織模型 targeting rules 為 preview 並將退役。屬 GitHub 平台資訊，不推論三個 CLI 能力或本專案設定。 |
+
+本次以官方 Releases API 與 GitHub Changelog 頁面查核版本／公告；未執行產品安全矩陣或 benchmark，仍標為「待實測」，不填寫 PASS。
+
 ## 2026-11-30 官方資料增量複查
 
 > 查證日期採 Asia/Taipei。版本狀態依 GitHub 官方 Releases API（stable = 非 draft、非 prerelease）；公告不代表本專案已安裝、重現或通過產品行為測試。
