@@ -1,5 +1,20 @@
 # AI Coding 工具版本追蹤表
 
+## 2026-12-03 官方資料增量複查
+
+> 查證日期採 Asia/Taipei。版本狀態依官方 GitHub Releases API（stable = 非 draft、非 prerelease）；公告不代表本專案已安裝、重現或通過產品行為測試。
+
+| 項目 | 本次查核 | 查證日期 | 官方來源 | 待驗證／解讀邊界 |
+|---|---|---|---|---|
+| Claude Code | v2.1.335 stable | 2026-12-03 Asia/Taipei | [v2.1.335 release](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) · [Releases](https://github.com/anthropics/claude-code/releases) | 2026-12-03 00:17 UTC 發布；公告含遠端 MCP connector、Linux desktop 與 harness audit 等變更。未安裝／回歸測試；方案限定與功能實際可用性須依官方說明及環境驗證。 |
+| Gemini CLI | v0.72.0 stable | 2026-12-03 Asia/Taipei | [v0.72.0 release](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0) · [Releases](https://github.com/google-gemini/gemini-cli/releases) | 2026-12-02 05:40 UTC 發布；官方 API 最新非 draft、非 prerelease。v0.73.0-preview.2 與 nightly 維持 preview／nightly，不納入 stable 主線；未安裝或實測。 |
+| Codex CLI | rust-v0.173.0 stable | 2026-12-03 Asia/Taipei | [rust-v0.173.0 release](https://github.com/openai/codex/releases/tag/rust-v0.173.0) · [Releases](https://github.com/openai/codex/releases) | 2026-12-02 02:16 UTC 發布；官方 API 最新非 draft、非 prerelease。包含 hooks failure blocking 等公告，未安裝或回歸測試。 |
+| MCP Python／TypeScript SDK | v2.3.0／v2.4.0 各自仍為最新 stable | 2026-12-03 Asia/Taipei | [Python SDK releases](https://github.com/modelcontextprotocol/python-sdk/releases) · [TypeScript SDK releases](https://github.com/modelcontextprotocol/typescript-sdk/releases) | 依官方 Releases API 各自最新非 draft、非 prerelease；不代表 client/server 相容性已測。 |
+| MCP protocol | 2026-07-28 仍為最新正式 revision | 2026-12-03 Asia/Taipei | [MCP releases](https://github.com/modelcontextprotocol/modelcontextprotocol/releases) · [Specification](https://modelcontextprotocol.io/specification/) | Releases API 最新正式標籤仍為 2026-07-28。協議主分支近期有 client support matrix 文件更新，文件維護不等於新 protocol release。 |
+| GitHub Changelog | 12/2 可見四項，含 Actions `pull_request_target` 預設封鎖公告 | 2026-12-03 Asia/Taipei | [2026 年 Changelog](https://github.blog/changelog/month/12-2026/) · [Actions 公告](https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/) | 另有 AI usage API 每模型 token 明細、billing report 24 個月限制、usage report user ID 欄位。Actions 公告需依 repo 是否受影響核對，不推論三個 CLI 能力或本專案設定。 |
+
+本次以官方 GitHub Releases API、官方 release notes、MCP releases 與 GitHub Changelog 查核；未執行產品安全矩陣或 benchmark，仍標為「待實測」，不填寫 PASS。
+
 ## 2026-12-02 官方資料增量複查
 
 > 查證日期採 Asia/Taipei。版本狀態依官方 GitHub Releases API（stable = 非 draft、非 prerelease）；公告不代表本專案已安裝、重現或通過產品行為測試。
