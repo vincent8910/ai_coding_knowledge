@@ -1,5 +1,20 @@
 # AI Coding 工具版本追蹤表
 
+## 2026-12-04 官方資料增量複查
+
+> 查證日期採 Asia/Taipei。版本狀態依官方 GitHub Releases（stable = 非 draft、非 prerelease）；公告不代表本專案已安裝、重現或通過產品行為測試。
+
+| 項目 | 本次查核 | 查證日期 | 官方來源 | 待驗證／解讀邊界 |
+|---|---|---|---|---|
+| Claude Code | v2.1.336 stable | 2026-12-04 Asia/Taipei | [v2.1.336 release](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) · [Releases](https://github.com/anthropics/claude-code/releases) | 2026-12-03 20:16 UTC 發布；以官方 Releases API 確認最新非 draft、非 prerelease。未安裝／回歸測試；功能可用性依方案與環境驗證。 |
+| Gemini CLI | v0.72.0 stable | 2026-12-04 Asia/Taipei | [v0.72.0 release](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0) · [Releases](https://github.com/google-gemini/gemini-cli/releases) | 最新 stable 仍為 v0.72.0；preview／nightly 不納入 stable 主線。未安裝或實測。 |
+| Codex CLI | rust-v0.173.0 stable | 2026-12-04 Asia/Taipei | [rust-v0.173.0 release](https://github.com/openai/codex/releases/tag/rust-v0.173.0) · [Releases](https://github.com/openai/codex/releases) | GitHub release 頁確認發布於 2026-12-02 02:16 UTC；官方 API 本次回應 502，未能用 API 複核是否有更新版本，故版本狀態需下次重查。未安裝或回歸測試。 |
+| MCP Python／TypeScript SDK | v2.3.0／v2.4.0 各自仍為最新 stable | 2026-12-04 Asia/Taipei | [Python SDK releases](https://github.com/modelcontextprotocol/python-sdk/releases) · [TypeScript SDK releases](https://github.com/modelcontextprotocol/typescript-sdk/releases) | 官方 Releases API 最新非 draft、非 prerelease；不代表 client/server 相容性已測。 |
+| MCP protocol | 2026-07-28 仍為最新正式 revision | 2026-12-04 Asia/Taipei | [MCP releases](https://github.com/modelcontextprotocol/modelcontextprotocol/releases) · [Specification](https://modelcontextprotocol.io/specification/) | 官方 Releases API 最新正式標籤仍為 2026-07-28。文件維護不等於新 protocol release。 |
+| GitHub Changelog | 最新 feed 條目日期至 12/03；包含 PR Overview、Copilot code review 掃描、issue timeline preview、Azure DevOps／Trello／Cypress connector、SHA-256 Git repos preview，以及 12/02 用量與 `pull_request_target` 公告 | 2026-12-04 Asia/Taipei | [GitHub Changelog feed](https://blog.github.com/changelog/feed/) · [2026 年 Changelog](https://blog.github.com/changelog/2026/) | 12/04 查核時官方 feed 最新條目為 12/03。預覽功能維持 preview 標示；平台公告不推論三個 CLI 能力或本專案設定。 |
+
+本次以官方 Releases API、Codex 官方 release 頁、MCP 官方 releases 與 GitHub Changelog feed 查核；Codex Releases API 回應 502，已明確保留此限制。未執行產品安全矩陣或 benchmark，仍標為「待實測」，不填寫 PASS。
+
 ## 2026-12-03 官方資料增量複查
 
 > 查證日期採 Asia/Taipei。版本狀態依官方 GitHub Releases API（stable = 非 draft、非 prerelease）；公告不代表本專案已安裝、重現或通過產品行為測試。
