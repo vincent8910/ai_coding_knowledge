@@ -1,5 +1,20 @@
 # AI Coding 工具版本追蹤表
 
+## 2026-12-05 官方資料增量複查
+
+> 查證日期採 Asia/Taipei。版本狀態依官方 GitHub Releases API（stable = 非 draft、非 prerelease）；公告不代表本專案已安裝、重現或通過產品行為測試。
+
+| 項目 | 本次查核 | 查證日期 | 官方來源 | 待驗證／解讀邊界 |
+|---|---|---|---|---|
+| Claude Code | v2.1.337 stable | 2026-12-05 Asia/Taipei | [v2.1.337 release](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) · [Releases](https://github.com/anthropics/claude-code/releases) | 官方 API 最新非 draft、非 prerelease；2026-12-04 19:25 UTC 發布。Release notes 含 plugin git address 安裝、部分 Desktop/cloud/Remote Control 背景 skill、MCP server detail `built_in` 欄位及多項修正；未安裝／回歸測試，不視為產品驗收。 |
+| Gemini CLI | v0.72.0 stable | 2026-12-05 Asia/Taipei | [v0.72.0 release](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0) · [Releases](https://github.com/google-gemini/gemini-cli/releases) | API 頂端另有 v0.73.0-preview.2 與 nightly，均為 prerelease；不納入 stable。未安裝／實測。 |
+| Codex CLI | rust-v0.174.0 stable | 2026-12-05 Asia/Taipei | [rust-v0.174.0 release](https://github.com/openai/codex/releases/tag/rust-v0.174.0) · [Releases](https://github.com/openai/codex/releases) | 官方 API 最新非 draft、非 prerelease；2026-12-04 02:05 UTC 發布。Release notes 提及 Cloud TUI、usage/status、read-only restriction 與 Linux/Windows symlink sandbox 修正等；未安裝／回歸測試。Alpha 不納入 stable。 |
+| MCP Python／TypeScript SDK | v2.3.0／v2.4.0 各自最新 stable | 2026-12-05 Asia/Taipei | [Python SDK releases](https://github.com/modelcontextprotocol/python-sdk/releases) · [TypeScript SDK releases](https://github.com/modelcontextprotocol/typescript-sdk/releases) | 依官方 API 各自最新非 draft、非 prerelease；不代表 client/server 相容性已測。 |
+| MCP protocol | 2026-07-28 最新正式 revision | 2026-12-05 Asia/Taipei | [MCP releases](https://github.com/modelcontextprotocol/modelcontextprotocol/releases) · [2026-07-28 specification](https://modelcontextprotocol.io/specification/2026-07-28) · [官方 Security Best Practices](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices.md) | Releases API 最新正式標籤仍為 2026-07-28；官方 llms.txt 確認現行版文件路徑。Security Best Practices 明示 DCR 自此版本 deprecated，並記載 proxy confused-deputy、token passthrough 等風險；尚未在本專案安全矩陣實測，不代表 PASS。 |
+| GitHub Changelog | 12/04 feed 最新條目涵蓋 GitHub Apps/OAuth apps expiring user tokens GA、Copilot usage metrics PR activity、code coverage view public preview 等 | 2026-12-05 Asia/Taipei | [官方 Changelog feed](https://blog.github.com/changelog/feed/) | feed 查得 12/04 條目；coverage view 為 preview。這些是 GitHub 平台公告，不推論三個 CLI 能力或本專案設定。 |
+
+本次直接查官方 Releases API、GitHub Changelog feed 與 MCP 官方文件；未執行產品安裝、安全測試或 benchmark。所有產品行為結果仍為「待實測」，不填寫 PASS。
+
 ## 2026-12-04 官方資料增量複查
 
 > 查證日期採 Asia/Taipei。版本狀態依官方 GitHub Releases（stable = 非 draft、非 prerelease）；公告不代表本專案已安裝、重現或通過產品行為測試。
