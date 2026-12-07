@@ -1,6 +1,6 @@
 # AI Coding 工具版本追蹤表
 
-## 2026-12-06 官方資料增量複查
+## 2026-12-07 官方資料增量複查
 
 > 查證日期採 Asia/Taipei。版本狀態依 GitHub 官方 Releases API（stable = 非 draft、非 prerelease）；公告不代表本專案已安裝、重現或通過產品行為測試。
 
@@ -11,7 +11,7 @@
 | Codex CLI | rust-v0.174.0 stable（未見較新 stable） | 2026-12-06 Asia/Taipei | [rust-v0.174.0 release](https://github.com/openai/codex/releases/tag/rust-v0.174.0) · [Releases API](https://api.github.com/repos/openai/codex/releases?per_page=30) | API 最新非 draft、非 prerelease；發布於 2026-12-04 02:05 UTC。未安裝／回歸測試；alpha 不納入 stable。 |
 | MCP Python／TypeScript SDK | v2.3.0／v2.4.0 各自最新 stable | 2026-12-06 Asia/Taipei | [Python SDK Releases API](https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=30) · [TypeScript SDK Releases API](https://api.github.com/repos/modelcontextprotocol/typescript-sdk/releases?per_page=30) | 官方 API 各自最新非 draft、非 prerelease；不代表 client/server 相容性已測。 |
 | MCP protocol | 2026-07-28 最新正式 revision | 2026-12-06 Asia/Taipei | [MCP releases API](https://api.github.com/repos/modelcontextprotocol/modelcontextprotocol/releases?per_page=30) · [2026-07-28 specification](https://modelcontextprotocol.io/specification/2026-07-28) | API 最新非 draft、非 prerelease 標籤仍為 2026-07-28；本次可開啟該版官方規格頁。未執行 protocol conformance 測試。 |
-| GitHub Changelog | RSS 最新條目於 2026-12-04 UTC；含 billing contact email verification、new GitHub Apps/OAuth apps expiring user tokens GA、Copilot usage metrics PR activity、VS Code November releases、repository code coverage public preview 等 | 2026-12-06 Asia/Taipei | [官方 Changelog RSS](https://blog.github.com/changelog/feed/) · [Expiring tokens GA](https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/) · [Code coverage preview](https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/) | 以 RSS 實際最新項目為準；coverage view 為 public preview。平台公告不推論三個 CLI 能力或本專案設定。 |
+| GitHub Changelog | RSS 最新條目於 2026-12-04 UTC；含 billing contact email verification、new GitHub Apps/OAuth apps expiring user tokens GA、Copilot usage metrics PR activity、VS Code November releases、repository code coverage public preview 等 | 2026-12-07 Asia/Taipei | [官方 Changelog RSS](https://blog.github.com/changelog/feed/) · [Expiring tokens GA](https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/) · [Code coverage preview](https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/) | 以 RSS 實際最新項目為準；coverage view 為 public preview。平台公告不推論三個 CLI 能力或本專案設定。 |
 
 本次直接讀取六個官方 GitHub Releases API、GitHub Changelog RSS 與 MCP 官方規格頁。未執行產品安裝、安全測試或 benchmark；所有產品行為結果仍為「待實測」，不填寫 PASS。
 

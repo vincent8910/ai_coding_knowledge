@@ -9,6 +9,7 @@
 - [這個專案在幹嘛？](#這個專案在幹嘛) — 顧問 vs 員工，一張表看懂差異
 - [為什麼非工程師也該學這個？](#為什麼非工程師也該學這個) — ROI 分析、駕駛員理論、Git/GitHub 的重要性
 - [快速導覽：從零到上手](#快速導覽從零到上手) — 主線 4 站 + 進階 8 主題
+- [版本與實測狀態](#版本與實測狀態) — 查證日期、官方來源與行為測試邊界
   - 主線：[COMPARISON](COMPARISON.md) → [INSTALL](INSTALL.md) → [USE_CASES](USE_CASES.md)
   - 進階：[Skill](SKILLS.md) · [Plugin](PLUGINS.md) · [Hooks](HOOKS.md) · [MCP](MCP-GUIDE.md) · [Subagent](SUBAGENTS.md) · [Computer Use](COMPUTER-USE.md) · [專案指令檔](PROJECT-INSTRUCTIONS.md) · [Agent Teams](AGENT-TEAMS.md)
 - [這份指南適合誰？](#這份指南適合誰) — 適合 / 不適合的人
@@ -49,6 +50,12 @@
 這條路徑涵蓋 context、permission、trust、sandbox、prompt injection、budget、背景任務、固定 benchmark、人工 review 與 rollback。
 
 第一批正式比較工具為：**Claude Code、Gemini CLI、Codex CLI**。工具特定行為都必須附版本、官方來源與查證日期。
+
+---
+
+## 版本與實測狀態
+
+版本追蹤與官方查證日期見 [AI Coding 工具版本追蹤表](TOOL-VERSION-TRACKING.md)。官方 release／changelog 可證明發布或公告狀態，不等同於本專案已安裝、相容性已確認、安全測試通過或 benchmark 完成；沒有固定環境下的實測證據時，產品行為一律標示「待實測」。
 
 ---
 
