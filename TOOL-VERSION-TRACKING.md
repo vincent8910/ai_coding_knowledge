@@ -1,5 +1,20 @@
 # AI Coding 工具版本追蹤表
 
+## 2026-12-10 官方資料增量複查
+
+> 查證日期採 Asia/Taipei。以下版本依官方 GitHub Releases 頁面當日可見標籤分層；release 公告不代表本專案已安裝、相容性已確認或產品行為測試通過。
+
+| 項目 | 本次查核 | 查證日期 | 官方來源 | 待驗證／解讀邊界 |
+|---|---|---|---|---|
+| Claude Code | v2.1.341 stable | 2026-12-10 Asia/Taipei | [v2.1.341 release](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) · [Releases API](https://api.github.com/repos/anthropics/claude-code/releases?per_page=30) | 官方 API 最新非 draft、非 prerelease；發布於 2026-12-09 20:25 UTC。未安裝或回歸測試，產品行為仍待實測。 |
+| Gemini CLI | v0.73.0 stable；v0.74.0-preview.0 與 v0.73.0-nightly.20261209 為 prerelease | 2026-12-10 Asia/Taipei | [v0.73.0 release](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) · [Releases API](https://api.github.com/repos/google-gemini/gemini-cli/releases?per_page=30) | API 最新非 draft、非 prerelease 為 v0.73.0；preview/nightly 不納入 stable 教學主線。未安裝或實測。 |
+| Codex CLI | rust-v0.175.0 stable | 2026-12-10 Asia/Taipei | [rust-v0.175.0 release](https://github.com/openai/codex/releases/tag/rust-v0.175.0) · [Releases API](https://api.github.com/repos/openai/codex/releases?per_page=30) | API 最新非 draft、非 prerelease；發布於 2026-12-09 01:53 UTC；alpha 不納入 stable。未安裝或回歸測試。 |
+| MCP protocol | 2026-07-28 為目前最新正式版 | 2026-12-10 Asia/Taipei | [MCP Releases API](https://api.github.com/repos/modelcontextprotocol/modelcontextprotocol/releases?per_page=30) · [2026-07-28 規格](https://modelcontextprotocol.io/specification/2026-07-28) | 官方 API 最新非 draft、非 prerelease 標籤為 2026-07-28；未執行 protocol conformance 測試。 |
+| MCP SDK | Python v2.3.0；TypeScript v2.5.0，各自最新 stable | 2026-12-10 Asia/Taipei | [Python SDK Releases API](https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=30) · [TypeScript SDK Releases API](https://api.github.com/repos/modelcontextprotocol/typescript-sdk/releases?per_page=30) | 依各 repo 官方 API 最新非 draft、非 prerelease；不代表 client/server 相容性已測。 |
+| GitHub Changelog | RSS 最新條目為 2026-12-09「Severity filters for GitHub Copilot code review」；此前亦有 12/08 條目 | 2026-12-10 Asia/Taipei | [官方 Changelog RSS](https://blog.github.com/changelog/feed/) · [12/09 條目](https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/) | 以 RSS 發布時間為準；屬 GitHub 平台公告，不推論三個 CLI 能力或本專案設定。 |
+
+本次以官方 GitHub Releases API、GitHub Changelog RSS 查核版本與公告日期。未執行產品安裝、安全測試或 benchmark；產品行為一律仍為「待實測」，不填寫 PASS。
+
 ## 2026-12-07 官方資料增量複查
 
 > 查證日期採 Asia/Taipei。版本狀態依 GitHub 官方 Releases API（stable = 非 draft、非 prerelease）；公告不代表本專案已安裝、重現或通過產品行為測試。
