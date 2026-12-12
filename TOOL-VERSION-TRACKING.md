@@ -1,5 +1,20 @@
 # AI Coding 工具版本追蹤表
 
+## 2026-12-12 官方資料增量複查
+
+> 查證日期採 Asia/Taipei。stable 依官方 GitHub Releases API 最新非 draft、非 prerelease release 判定；公告不代表本專案已安裝、相容性已確認或產品行為測試通過。
+
+| 項目 | 本次查核 | 查證日期 | 官方來源 | 待驗證／解讀邊界 |
+|---|---|---|---|---|
+| Claude Code | v2.1.346 stable | 2026-12-12 Asia/Taipei | [v2.1.346 release](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) · [Releases API](https://api.github.com/repos/anthropics/claude-code/releases?per_page=100) | 官方 API 最新非 draft、非 prerelease；發布於 2026-12-11 19:54 UTC。未安裝或回歸測試，產品行為仍待實測。 |
+| Gemini CLI | v0.73.0 stable | 2026-12-12 Asia/Taipei | [v0.73.0 release](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) · [Releases API](https://api.github.com/repos/google-gemini/gemini-cli/releases?per_page=100) | 官方 API 最新非 draft、非 prerelease；發布於 2026-12-08 22:45 UTC。未安裝或實測，preview/nightly 不納入 stable 主線。 |
+| Codex CLI | rust-v0.177.3 stable | 2026-12-12 Asia/Taipei | [rust-v0.177.3 release](https://github.com/openai/codex/releases/tag/rust-v0.177.3) · [Releases API](https://api.github.com/repos/openai/codex/releases?per_page=100) | 官方 API 最新非 draft、非 prerelease；發布於 2026-12-11 23:26 UTC。未安裝或回歸測試，alpha 不納入 stable。 |
+| MCP protocol | 2026-07-28 最新正式版 | 2026-12-12 Asia/Taipei | [Releases API](https://api.github.com/repos/modelcontextprotocol/modelcontextprotocol/releases?per_page=100) · [2026-07-28 規格](https://modelcontextprotocol.io/specification/2026-07-28) | 官方 API 最新非 draft、非 prerelease 標籤仍為 2026-07-28；未執行 protocol conformance 測試。 |
+| MCP SDK | Python v2.3.0；TypeScript v2.5.0，各自最新 stable | 2026-12-12 Asia/Taipei | [Python SDK Releases API](https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=100) · [TypeScript SDK Releases API](https://api.github.com/repos/modelcontextprotocol/typescript-sdk/releases?per_page=100) | 依各 repository 官方 API 最新非 draft、非 prerelease；不代表 client/server 相容性已測。 |
+| GitHub Changelog | RSS 最新可見 2026-12-12 UTC 條目：GPT-6.3 Astra in GitHub Copilot、Copilot usage reporting 改善；12/10 另有 programmatic tool calling、issue artifacts GA 等 | 2026-12-12 Asia/Taipei | [官方 Changelog RSS](https://blog.github.com/changelog/feed/) · [GPT-6.3 Astra](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/) · [Usage reporting](https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/) · [Programmatic tool calling](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/) | 依 RSS 發布時間；GitHub Copilot 平台公告不推論三個 CLI 能力或本專案設定。 |
+
+本次直接查詢六個官方 GitHub Releases API 與 GitHub Changelog RSS。未執行產品安裝、安全測試或 benchmark；產品行為一律仍為「待實測」，不填寫 PASS。
+
 ## 2026-12-11 官方資料增量複查
 
 > 查證日期採 Asia/Taipei。以下 stable 依官方 GitHub Releases API 中最新非 draft、非 prerelease release 判定；公告不代表本專案已安裝、相容性已確認或產品行為測試通過。
