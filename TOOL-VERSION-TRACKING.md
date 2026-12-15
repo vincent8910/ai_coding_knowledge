@@ -1,5 +1,20 @@
 # AI Coding 工具版本追蹤表
 
+## 2026-12-15 官方資料增量複查
+
+> 查證日期採 Asia/Taipei。stable 依官方 GitHub Releases API 最新非 draft、非 prerelease release 判定；公告不代表本專案已安裝、相容性已確認或產品行為測試通過。
+
+| 項目 | 本次查核 | 查證日期 | 官方來源 | 待驗證／解讀邊界 |
+|---|---|---|---|---|
+| Claude Code | v2.1.347 stable | 2026-12-15 Asia/Taipei | [v2.1.347 release](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) · [Releases API](https://api.github.com/repos/anthropics/claude-code/releases?per_page=50) | API 最新非 draft、非 prerelease；發布於 2026-12-14 19:55 UTC。未安裝或回歸測試，產品行為仍待實測。 |
+| Gemini CLI | v0.73.0 stable；v0.74.0-preview.1 與 v0.75.0-nightly 為 prerelease | 2026-12-15 Asia/Taipei | [v0.73.0 release](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) · [Releases API](https://api.github.com/repos/google-gemini/gemini-cli/releases?per_page=50) | API 最新非 draft、非 prerelease 為 v0.73.0；preview/nightly 不納入 stable 教學主線。未安裝或實測。 |
+| Codex CLI | rust-v0.177.4 stable；rust-v0.179.0-alpha.2 為 alpha | 2026-12-15 Asia/Taipei | [rust-v0.177.4 release](https://github.com/openai/codex/releases/tag/rust-v0.177.4) · [Releases API](https://api.github.com/repos/openai/codex/releases?per_page=50) | API 最新非 draft、非 prerelease；alpha 僅列觀察，不納入 stable。未安裝或回歸測試。 |
+| MCP protocol | 2026-07-28 最新正式版 | 2026-12-15 Asia/Taipei | [Releases API](https://api.github.com/repos/modelcontextprotocol/modelcontextprotocol/releases?per_page=50) · [2026-07-28 規格](https://modelcontextprotocol.io/specification/2026-07-28) | API 最新非 draft、非 prerelease 標籤仍為 2026-07-28；未執行 protocol conformance 測試。 |
+| MCP SDK | Python v2.3.0；TypeScript v2.5.0，各自最新 stable | 2026-12-15 Asia/Taipei | [Python SDK Releases API](https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=50) · [TypeScript SDK Releases API](https://api.github.com/repos/modelcontextprotocol/typescript-sdk/releases?per_page=50) | 依各 repository 官方 API 最新非 draft、非 prerelease；不代表 client/server 相容性已測。 |
+| GitHub Changelog | RSS 最新可見 2026-12-14 UTC：npm 停止以 bypass-2FA token 直接發布的公告；另有 PyPI 套件防火牆支援 | 2026-12-15 Asia/Taipei | [官方 Changelog RSS](https://blog.github.com/changelog/feed/) · [npm 公告](https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/) · [PyPI firewall](https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/) | 以本次官方 RSS 最新項目為準；平台公告不推論三個 CLI 能力或本專案設定。 |
+
+本次直接查詢五個官方 GitHub Releases API 與 GitHub Changelog RSS。未執行產品安裝、安全測試或 benchmark；產品行為仍為「待實測」，不填寫 PASS。
+
 ## 2026-12-13 官方資料增量複查
 
 > 查證日期採 Asia/Taipei。stable 依官方 GitHub Releases API 最新非 draft、非 prerelease release 判定；公告不代表本專案已安裝、相容性已確認或產品行為測試通過。
