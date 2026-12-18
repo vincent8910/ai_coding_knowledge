@@ -1,5 +1,20 @@
 # AI Coding 工具版本追蹤表
 
+## 2026-12-18 官方資料增量複查
+
+> 查證日期採 Asia/Taipei。Stable 依官方 GitHub Releases API 最新非 draft、非 prerelease release 判定；公告不代表本專案已安裝、相容性已確認或產品行為測試通過。
+
+| 項目 | 本次查核 | 查證日期 | 官方來源 | 待驗證／解讀邊界 |
+|---|---|---|---|---|
+| Claude Code | v2.1.352 stable | 2026-12-18 Asia/Taipei | [v2.1.352 release](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) · [Releases API](https://api.github.com/repos/anthropics/claude-code/releases?per_page=5) | API 最新非 draft、非 prerelease；2026-12-17 18:35 UTC 發布。未安裝或回歸測試，產品行為仍待實測。 |
+| Gemini CLI | v0.74.1 stable；v0.75.0-preview.1 與 v0.76.0-nightly.20261217 為 prerelease | 2026-12-18 Asia/Taipei | [v0.74.1 release](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1) · [Releases API](https://api.github.com/repos/google-gemini/gemini-cli/releases?per_page=5) | 依 API 最新非 draft、非 prerelease 分層；preview/nightly 不納入 stable 教學主線。未安裝或實測。 |
+| Codex CLI | rust-v0.179.0 stable；rust-v0.180.0-alpha.3 為 alpha | 2026-12-18 Asia/Taipei | [rust-v0.179.0 release](https://github.com/openai/codex/releases/tag/rust-v0.179.0) · [Releases API](https://api.github.com/repos/openai/codex/releases?per_page=5) | Alpha 僅列觀察，不納入 stable。未安裝或回歸測試。 |
+| MCP protocol | 2026-07-28 最新正式版 | 2026-12-18 Asia/Taipei | [Releases API](https://api.github.com/repos/modelcontextprotocol/modelcontextprotocol/releases?per_page=10) · [2026-07-28 規格](https://modelcontextprotocol.io/specification/2026-07-28) | API 最新正式標籤仍為 2026-07-28；未執行 protocol conformance 測試。 |
+| MCP SDK | Python v2.3.0；TypeScript SDK v2.6.0（另見 v1.32.3） | 2026-12-18 Asia/Taipei | [Python SDK Releases API](https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=10) · [TypeScript SDK Releases API](https://api.github.com/repos/modelcontextprotocol/typescript-sdk/releases?per_page=10) | 各自官方 API 最新穩定版本；TypeScript v2.6.0 於 12/17 發布。版本不代表 client/server 相容性已測。 |
+| GitHub Changelog | RSS 最新條目：2026-12-17「List GitHub Code Quality findings with the GitHub MCP server」 | 2026-12-18 Asia/Taipei | [官方 Changelog RSS](https://blog.github.com/changelog/feed/) | RSS 最新項目發布於 2026-12-17 21:38 UTC；屬 GitHub 平台公告，不推論三個 CLI 能力或本專案設定。 |
+
+本次直接查詢 Claude Code、Gemini CLI、Codex、MCP protocol 與兩個 MCP SDK 官方 Releases API，以及 GitHub Changelog RSS；並開啟 MCP 官方規格頁。未執行產品安裝、安全測試或 benchmark；產品行為仍為「待實測」，不填寫 PASS。
+
 ## 2026-12-16 官方資料增量複查
 
 > 查證日期採 Asia/Taipei。stable 依官方 GitHub Releases API 最新非 draft、非 prerelease release 判定；發布公告不代表本專案已安裝、相容性已確認或產品行為測試通過。
