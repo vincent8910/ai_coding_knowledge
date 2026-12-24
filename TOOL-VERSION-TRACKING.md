@@ -1,5 +1,20 @@
 # AI Coding 工具版本追蹤表
 
+## 2026-12-24 官方資料增量複查
+
+> 查證日期採 Asia/Taipei。Stable 依官方 GitHub Releases API 最新非 draft、非 prerelease release 判定；公告不代表本專案已安裝、相容性已確認或產品行為測試通過。
+
+| 項目 | 本次查核 | 查證日期 | 官方來源 | 待驗證／解讀邊界 |
+|---|---|---|---|---|
+| Claude Code | v2.1.357 stable | 2026-12-24 Asia/Taipei | [v2.1.357 release](https://github.com/anthropics/claude-code/releases/tag/v2.1.357) · [Releases API](https://api.github.com/repos/anthropics/claude-code/releases?per_page=100) | API 最新非 draft、非 prerelease；2026-12-23 03:05 UTC 發布。未安裝或回歸測試，產品行為仍待實測。 |
+| Gemini CLI | v0.74.1 stable；v0.75.0-preview.1 與 v0.76.0-nightly.20261218 為 prerelease | 2026-12-24 Asia/Taipei | [v0.74.1 release](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1) · [Releases API](https://api.github.com/repos/google-gemini/gemini-cli/releases?per_page=100) | API 最新非 draft、非 prerelease 為 v0.74.1；preview/nightly 不納入 stable 教學主線。未安裝或實測。 |
+| Codex CLI | rust-v0.180.0 stable；rust-v0.181.0-alpha.9 為 alpha | 2026-12-24 Asia/Taipei | [rust-v0.180.0 release](https://github.com/openai/codex/releases/tag/rust-v0.180.0) · [Releases API](https://api.github.com/repos/openai/codex/releases?per_page=100) | API 最新非 draft、非 prerelease；alpha 僅列觀察，不納入 stable。未安裝或回歸測試。 |
+| MCP protocol | 2026-07-28 最新正式版 | 2026-12-24 Asia/Taipei | [Releases API](https://api.github.com/repos/modelcontextprotocol/modelcontextprotocol/releases?per_page=100) · [2026-07-28 規格](https://modelcontextprotocol.io/specification/2026-07-28) | API 最新非 draft、非 prerelease 標籤仍為 2026-07-28；未執行 protocol conformance 測試。 |
+| MCP SDK | Python v2.4.1；TypeScript SDK v2.6.0（另見 v1.32.3） | 2026-12-24 Asia/Taipei | [Python SDK Releases API](https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=100) · [TypeScript SDK Releases API](https://api.github.com/repos/modelcontextprotocol/typescript-sdk/releases?per_page=100) | 依各 repository 官方 API 最新非 draft、非 prerelease；各 SDK 版本不代表 client/server 相容性已測。 |
+| GitHub Changelog | RSS 最新條目：2026-12-23「Secret scanning adds CrowdStrike and GoDaddy detectors」 | 2026-12-24 Asia/Taipei | [官方 Changelog 條目](https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/) · [官方 Changelog RSS](https://blog.github.com/changelog/feed/) | RSS 最新項目發布於 2026-12-23 18:35 UTC；屬 GitHub 平台公告，不推論三個 CLI 能力或本專案設定。 |
+
+本次直接查詢 Claude Code、Gemini CLI、Codex、MCP protocol 與兩個 MCP SDK 官方 Releases API，以及 GitHub Changelog RSS；並查閱 MCP 官方 2026-07-28 規格資料。未執行產品安裝、安全測試、protocol conformance 或 benchmark；產品行為仍為「待實測」，不填寫 PASS。
+
 ## 2026-12-22 官方資料增量複查
 
 > 查證日期採 Asia/Taipei。Stable 依官方 GitHub Releases API 最新非 draft、非 prerelease release 判定；公告不代表本專案已安裝、相容性已確認或產品行為測試通過。
